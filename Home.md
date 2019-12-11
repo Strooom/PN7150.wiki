@@ -1,4 +1,4 @@
-When including [Near Field Communication](https://en.wikipedia.org/wiki/Near-field_communication) (NFC) into your application, you will typically do it through a dedicated integrated circuit such as the RC522 or PN532. The latest and most advanced NFC component is the NXP **PN7150**
+When including [Near Field Communication](https://en.wikipedia.org/wiki/Near-field_communication) (NFC) into your application, you will typically do it through a dedicated integrated circuit such as the RC522 or PN532. The latest and most advanced NFC component is the [NXP PN7150](https://www.nxp.com/products/rfid-nfc/nfc-hf/nfc-readers/high-performance-nfc-controller-with-integrated-firmware-for-smart-devices:PN7150)
 
 Most of NFC is being standardized by the [NFC Forum](https://nfc-forum.org/). Even if it is a non-profit organisation, the NFC-Forum standards are only free for members, and membership is expensive. So this Wiki is written to help you getting started with NFC.
 
