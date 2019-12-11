@@ -6,7 +6,7 @@ On top of the standard I2C signals (SDA, SCL), the PN7150 requires two extra gen
 
 You need to create one, global object instance of this class, eg.
 
-`PN7150Interface theInterface = PN7150Interface(14, 13);   // creates a global NFC device interface object, attached to pins 14 (IRQ) and 13 (VEN) and using the default I2C address 0x28`
+`PN7150Interface theInterface = PN7150Interface(14, 13);   // creates a global NFC device interface object, attached to MCU pins 14 (IRQ) and 13 (VEN) and using the default I2C address 0x28`
 
 `initialize(void);`
 initialize the extra pins IRQ and VEN, perform a PN7150 Reset and initialize the I2C
