@@ -12,5 +12,8 @@ On top of the formatting of messages, the standards define some standard behavio
 which messages are needed to initialize the NFC device
 what messages sequence is needed to start polling for NFC smartCards, etc.
 
-This is all defined through use of a [State Machine](https://en.wikipedia.org/wiki/Finite-state_machine)
+This is all defined through use of a [State Machine](https://en.wikipedia.org/wiki/Finite-state_machine).
 The NCI part of the driver helps you with this state machine.
+
+Because each Command to the PN7150 requires a Response, I decided to create extra states for this. An example:
+in NCI-State 'RF_Idle' the MCU sends 'Discover_CMD'. According to NCI, the state should move to 'RF_Discovery'. But only if the 'Discover_CMD' was succesful, which you can only know from the 'Discover_RSP' response. So an additional state is , needed, where we wait for a response. With the correct response we move the state to 'RF_Discover', if not, we return or handle it as an error.
