@@ -2,7 +2,7 @@ The NFC Forum has standardized the communication between the MCU (they call it D
 
 To summarize this standard, you have : **Data** messages and **Control** messages.
 Control messages come in 3 types:
-* Commands : instruct the PN7150 to do something
+* Command : instruct the PN7150 to do something
 * Response : The PN7150 responds to your command
 * Notification : The PN7150 let's you know, something happened
 
